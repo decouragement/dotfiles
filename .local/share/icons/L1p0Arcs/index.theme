@@ -1,0 +1,10 @@
+[Icon Theme]
+Name=L1p0Arcs
+Inherits=Papirus-Dark,Adwaita,hicolor
+Directories=scalable/status
+[scalable/status]
+Size=16
+Type=Scalable
+MinSize=8
+MaxSize=128
+Context=Status

@@ -1,0 +1,177 @@
+{
+    "height": 40,
+    "spacing": 6,
+    "modules-left": [
+        "group/left"
+    ],
+    "modules-center": [
+        "clock",
+        "custom/timer"
+    ],
+    "modules-right": [
+        "group/right"
+    ],
+    "custom/arch": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "matuwall -d ~/Images/wallpapers -b awww --no-backend-args --backend-arg=--transition-type=fade --backend-arg=--transition-duration=1 --backend-arg=--transition-bezier=0.42,0,0.58,1 --backend-arg=--transition-fps=165 --no-carousel -p top -c 4 -r 2 -w 240 --height 135 --background '#141414e6' --panel-radius 18 --radius 12 --ring '#ffffff' --ring-width 2 --shadow-width 0 --zoom-percent 0 --close-on-focus-loss"
+    },
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": {
+            "activated": "",
+            "deactivated": ""
+        }
+    },
+    "custom/pacman": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "kitty -e topgrade --disable hyprpm"
+    },
+    "hyprland/workspaces": {
+        "all-outputs": true,
+        "warp-on-scroll": false,
+        "enable-bar-scroll": false,
+        "disable-scroll-wraparound": true,
+        "active-only": false,
+        "format": "{icon}",
+        "format-icons": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "default": "•"
+        },
+        "disable-scroll": true
+    },
+    "mpris": {
+        "format": " {artist}  [ {position} / {length} ]",
+        "interval": 1
+    }, 
+    "custom/cava": {
+    "exec": "python3 ~/.config/waybar/scripts/cava.py",
+    "tooltip": false,
+    "escape": true
+    },
+
+    "hyprland/window": {
+        "format": "{title}",
+        "max-length": 20,
+        "min-length": 0,
+        "all-outputs": true,
+        "separate-outputs": true
+    },
+    "memory": {
+        "format": "   {used:0.1f}gb",
+        "interval": 2,
+        "tooltip": false,
+        "on-click": "kitty -e btop"
+    },
+    "tray": {
+        "icon-size": 14,
+        "spacing": 10
+    },
+    "wireplumber": {
+        "scroll-step": 5,
+        "format": "󰋋",
+        "format-muted": "󰟎",
+        "on-click": "pavucontrol",
+        "on-click-right": "easyeffects",
+        "on-click-middle": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "tooltip": true,
+        "tooltip-format": "{volume}%"
+    },
+    "network": {
+        "format-wifi": "",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰖪",
+        "tooltip-format": "{ifname} · {ipaddr}",
+        "on-click": "sh -c 'if [ -x /usr/bin/l1p0-menus ]; then exec /usr/bin/l1p0-menus --toggle wifi; else exec l1p0-menus --toggle wifi; fi' >> \"$HOME/.cache/waybar-l1p0.log\" 2>&1",
+        "format": "",
+        "format-disabled": "󰖪",
+        "format-linked": "",
+        "tooltip-format-wifi": "{essid} ({signalStrength}%)",
+        "tooltip-format-disconnected": "Wi-Fi disconnected",
+        "tooltip-format-disabled": "Wi-Fi disabled"
+    },
+    "hyprland/language": {
+        "format": "{}",
+        "format-en": "EN",
+        "format-ru": "RU",
+        "tooltip-format": "Keyboard layout: {}",
+        "on-click": "hyprctl switchxkblayout current next"
+    },
+    "clock": {
+        "format": "{:%a %d %b   %H : %M}",
+        "local": "C",
+        "tooltip": true,
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        "calendar": {
+            "mode": "month",
+            "format": {
+                "months": "<span color='#C0C0C0'><b>{}</b></span>",
+                "days": "<span color='#888888'>{}</span>",
+                "weekdays": "<span color='#C0C0C0'><b>{}</b></span>",
+                "today": "<span color='#FFFFFF'><b>{}</b></span>"
+            }
+        },
+        "on-click-right": "python3 \"$HOME/.config/waybar/scripts/timer.py\" menu"
+    },
+    "group/left": {
+        "orientation": "horizontal",
+        "modules": [
+            "custom/arch",
+            "idle_inhibitor",
+            "custom/power-profile",
+            "custom/pacman",
+            "hyprland/workspaces",
+            "custom/cava",
+            "mpris"
+        ]
+    },
+    "bluetooth": {
+        "format": "󰂯",
+        "format-disabled": "󰂲",
+        "format-off": "󰂲",
+        "format-connected": "󰂱",
+        "tooltip-format": "Bluetooth: {status}",
+        "tooltip-format-connected": "{device_alias}",
+        "on-click": "sh -c 'if [ -x /usr/bin/l1p0-menus ]; then exec /usr/bin/l1p0-menus --toggle bluetooth; else exec l1p0-menus --toggle bluetooth; fi' >> \"$HOME/.cache/waybar-l1p0.log\" 2>&1"
+    },
+    "group/right": {
+        "orientation": "horizontal",
+        "modules": [
+            "custom/weather",
+            "tray",
+            "wireplumber",
+            "bluetooth",
+            "network",
+            "hyprland/language"
+        ]
+    },
+    "custom/weather": {
+    "format": "{}",
+    "exec": "curl -4 -fsS --max-time 10 -A 'WaybarWeather/1.0' 'https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=56.84&lon=60.61' | python3 -c 'import json,sys; d=json.load(sys.stdin)[\"properties\"][\"timeseries\"][0][\"data\"]; t=d[\"instant\"][\"details\"][\"air_temperature\"]; s=d[\"next_1_hours\"][\"summary\"][\"symbol_code\"]; print((\"❄️\" if \"snow\" in s else \"⛈\" if \"thunder\" in s else \"🌧\" if \"rain\" in s else \"🌫\" if \"fog\" in s else \"⛅️\" if \"partlycloudy\" in s else \"☁️\" if \"cloudy\" in s else \"☾\" if \"night\" in s else \"☀️\")+\" \"+str(round(t))+\"°C\")'",
+    "interval": 600,
+    "tooltip": false
+    },
+    "custom/power-profile": {
+        "exec": "bash \"$HOME/.config/waybar/scripts/powerprofile.sh\" display",
+        "interval": 2,
+        "on-click": "bash \"$HOME/.config/waybar/scripts/powerprofile.sh\" toggle",
+        "tooltip": false
+    },
+    "custom/timer": {
+        "exec": "python3 \"$HOME/.config/waybar/scripts/timer.py\" status",
+        "return-type": "json",
+        "interval": 1,
+        "on-click": "python3 \"$HOME/.config/waybar/scripts/timer.py\" menu",
+        "tooltip": true
+    }
+}
+

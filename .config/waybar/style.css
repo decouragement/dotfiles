@@ -1,0 +1,263 @@
+/* colors defined at top for easy configuring */
+@define-color background rgba(20,20,20, 0.9);
+@define-color second-background #353535;
+@define-color text #C0C0C0;
+@define-color borders #c0c0c0;
+@define-color focused #474747;
+@define-color focused2 #c0c0c0;
+@define-color color1 #C0C0C0;
+@define-color color2 #C0C0C0;
+@define-color color3 #c0c0c0;
+@define-color urgent #B05A5A;
+
+* {
+  font-family: "Montserrat", monospace;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+#custom-arch,
+#idle_inhibitor,
+#custom-pacman,
+#wireplumber {
+  font-family: "Montserrat";
+  font-size: 15px;
+  font-weight: 700;
+}
+
+
+
+window#waybar {
+  background-color: transparent;
+  border-bottom: 0;
+  color: @text;
+  transition: background-color 0.5s;
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+window#waybar.empty #window {
+  background-color: transparent;
+}
+
+/* configuring the modules */
+.modules-left {
+  margin: 10px 0 0 10px;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+.modules-center {
+  margin: 10px 0 0 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+.modules-right {
+  margin: 10px 10px 0 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+button {
+  border: none;
+}
+
+/* left island */
+
+#custom-arch {
+  padding: 0 8px;
+  border-radius: 8px;
+}
+
+#custom-arch:hover {
+  color: @color1;
+}
+
+#idle_inhibitor {
+  padding: 0 7px;
+}
+
+#idle_inhibitor:hover {
+  color: @color1;
+}
+
+#custom-pacman {
+  padding: 0 15px 0 9px;
+}
+
+#custom-pacman:hover {
+  color: @color1;
+}
+
+/* workspace pannel */
+#workspaces button {
+  min-width: 0;
+  padding: 0 8px 0 8px;
+  background-color: transparent;
+  color: @text;
+  border-radius: 0;
+}
+
+#workspaces button:hover {
+  background-color: @second-background;
+}
+
+#workspaces button.active {
+  color: @focused2;
+  background-color: @second-background;
+}
+
+#workspaces button.urgent {
+  background-color: @urgent;
+}
+
+.modules-left>widget:first-child>#workspaces {
+  margin-left: 0;
+}
+
+.modules-right>widget:last-child>#workspaces {
+  margin-right: 0;
+}
+
+/* media player */
+#mpris {
+  padding: 0 10px;
+  color: @text;
+  background-color: #141414;
+  color: #d9d9d9;
+  border-radius: 8px;
+  margin-left: 0;
+}
+
+#custom-cava {
+    color: #D9D9D9;
+    font-family: "JetBrains Mono";
+    font-size: 13px;
+    padding: 0 10px 0 6px;
+    margin: 0;
+}
+
+/* center module */
+#window {
+  padding: 0 5px;
+}
+
+/* Right Island */
+
+#clock,
+#cpu,
+#memory,
+#network,
+#language {
+  padding: 0 10px;
+}
+
+#clock:hover,
+#cpu:hover,
+#memory:hover,
+#network:hover,
+#language:hover {
+  color: @color1;
+}
+
+#wireplumber {
+  padding: 0 5px;
+}
+
+#wireplumber:hover {
+  color: @color1;
+}
+
+#wireplumber.muted {
+  color: @urgent;
+}
+
+#language {
+  padding: 0 10px;
+  color: @text;
+  min-width: 20px;
+}
+
+#language.RU {
+  color: @color3;
+  font-weight: bold;
+}
+
+#tray {
+  padding: 0 8px;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+  -gtk-icon-effect: highlight;
+  background-color: @urgent;
+  border-radius: 4px;
+}
+
+#network.disconnected {
+  color: @urgent;
+}
+
+/* Rounded islands */
+#left, #right, #window {
+  background-color: @background;
+  border: 1px solid alpha(@borders, 0.30);
+  border-radius: 8px;
+  padding: 0 5px;
+}
+#left { padding: 0 0 0 5px; }
+#workspaces { margin-right: 5px; }
+#mpris {
+  background-color: #e6e6e6;
+  color: #141414;
+  border-radius: 7px;
+  border: none;
+  margin: 1px 1px 1px 0;
+  padding: 0 10px;
+}
+#mpris.stopped { background: transparent; padding: 0; margin: 0; }
+#window { padding: 0 10px; }
+window#waybar.empty #window {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  opacity: 0;
+}
+#cpu { padding-right: 5px; }
+#memory { padding-left: 5px; }
+button:hover { box-shadow: none; text-shadow: none; }
+
+#workspaces button.active { border-radius: 0; }
+#wireplumber { font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat"; }
+#wireplumber.muted:hover { color: @urgent; }
+
+#bluetooth { padding: 0 5px; font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat"; }
+#bluetooth.connected { color: @text; }
+#bluetooth.disabled, #bluetooth.off { color: #B05A5A; }
+
+#network { font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Font Awesome 6 Free", "Montserrat"; }
+
+#network.disconnected, #network.disabled, #network.linked { color: #777777; }
+
+#network.disabled, #network.disabled:hover, #network.disconnected, #network.disconnected:hover { color: #B05A5A; }
+#network.linked { color: #777777; }
+
+#clock { background-color: @background; border: 1px solid alpha(@borders, 0.30); border-radius: 8px; padding: 0 10px; }
+#custom-weather { padding: 0 8px; }
+#memory { padding: 0 6px; margin: 0; }
+
+#custom-power-profile { padding: 0 4px 0 12px; color: @text; font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat"; }
+#custom-timer { background-color: @background; border: 1px solid alpha(@borders, 0.30); border-radius: 8px; padding: 0 10px; color: @text; }
+#custom-timer.paused { color: #888888; }
+#custom-timer.idle { background: transparent; border: none; padding: 0; margin: 0; min-width: 0; }

@@ -1,0 +1,22 @@
+Cache and logs
+.cache/
+Cache/
+*.log
+*.tmp
+*.bak
+Private data
+.env
+.env.*
+*.key
+*.pem
+cookie
+cookies.sqlite
+fish_history
+fish_variables
+Application data
+.config/easyeffects/db/
+.config/Code/User/globalStorage/
+.config/Code/User/workspaceStorage/
+System files
+.DS_Store
+Thumbs.db

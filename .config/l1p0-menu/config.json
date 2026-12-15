@@ -1,0 +1,7 @@
+{
+    "network": {
+        "margin": "6, 12",
+        "anchor": "top-right",
+        "notification": true
+    }
+}

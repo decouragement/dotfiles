@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -eu
+exec python3 -c 'import gi; gi.require_version("Gtk", "4.0"); from gi.repository import Gtk; Gtk.init(); Gtk.Settings.get_default().set_property("gtk-icon-theme-name", "L1p0Arcs"); import runpy,sys,shutil; p=shutil.which("l1p0-menus"); sys.argv[0]=p; runpy.run_path(p,run_name="__main__")' "$@"

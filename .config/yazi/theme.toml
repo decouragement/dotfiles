@@ -1,0 +1,190 @@
+# ~/.config/yazi/theme.toml
+# vim:fileencoding=utf-8:foldmethod=marker
+# Монохромная тема в стиле Carbon: #141414 + оттенки серого
+
+[app]
+overall = { bg = "#141414" }
+
+
+[mgr]
+cwd = { fg = "#c0c0c0" }
+
+# Find
+find_keyword  = { fg = "#141414", bg = "#d4d4d4" }
+find_position = { fg = "#d4d4d4", bg = "reset", bold = true, italic = true }
+
+# Symlink
+symlink_target = { italic = true }
+
+# Marker
+marker_copied   = { fg = "#B05A5A", bg = "#B05A5A" }
+marker_cut      = { fg = "#888888", bg = "#888888" }
+marker_selected = { fg = "#d4d4d4", bg = "#d4d4d4" }
+
+# Count
+count_copied   = { fg = "#c0c0c0", bg = "#141414" }
+count_cut      = { fg = "#c0c0c0", bg = "#141414" }
+count_selected = { fg = "#c0c0c0", bg = "#141414" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#3a3a3a" }
+
+
+[tabs]
+active   = { fg = "#141414", bg = "#d4d4d4", bold = true }
+inactive = { fg = "#888888", bg = "#1e1e1e" }
+
+# Separator
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+
+
+
+
+
+[mode]
+normal_main = { fg = "#141414", bg = "#d4d4d4", bold = true }
+normal_alt  = { fg = "#d4d4d4", bg = "#1e1e1e" }
+
+select_main = { fg = "#141414", bg = "#a0a0a0", bold = true }
+select_alt  = { fg = "#a0a0a0", bg = "#1e1e1e" }
+
+unset_main = { fg = "#141414", bg = "#888888", bold = true }
+unset_alt  = { fg = "#888888", bg = "#1e1e1e" }
+
+[indicator]
+parent  = { bg = "#1e1e1e" }
+current = { bg = "#1e1e1e" }
+preview = { underline = true }
+padding = { open = "█", close = "█" }
+
+[status]
+overall = { }
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+# Permissions
+perm_sep   = { fg = "#3a3a3a" }
+perm_type  = { fg = "#d4d4d4" }
+perm_read  = { fg = "#a0a0a0" }
+perm_write = { fg = "#ffffff" }
+perm_exec  = { fg = "#888888" }
+
+# Progress
+progress_label  = { fg = "#d4d4d4", bold = true }
+progress_normal = { fg = "#a0a0a0", bg = "#1e1e1e" }
+progress_error  = { fg = "#ffffff", bg = "#555555" }
+
+[which]
+cols            = 3
+mask            = { bg = "#1e1e1e" }
+cand            = { fg = "#d4d4d4" }
+rest            = { fg = "#888888" }
+desc            = { fg = "#a0a0a0" }
+separator       = "  "
+separator_style = { fg = "#3a3a3a" }
+
+[confirm]
+border     = { fg = "#555555" }
+title      = { fg = "#d4d4d4" }
+body       = { fg = "#d4d4d4" }
+list       = { fg = "#a0a0a0" }
+btn_yes    = { reversed = true, fg = "#d4d4d4" }
+btn_no     = { fg = "#888888" }
+btn_labels = [ "  [Y]es  ", "  (N)o  " ]
+
+[spot]
+border = { fg = "#555555" }
+title  = { fg = "#d4d4d4" }
+
+tbl_col  = { fg = "#d4d4d4" }
+tbl_cell = { fg = "#141414", bg = "#a0a0a0" }
+
+
+[notify]
+title_info  = { fg = "#d4d4d4" }
+title_warn  = { fg = "#a0a0a0" }
+title_error = { fg = "#ffffff" }
+
+[pick]
+border   = { fg = "#555555" }
+active   = { fg = "#ffffff", bold = true }
+inactive = { fg = "#888888" }
+
+
+[input]
+border   = { fg = "#555555" }
+title    = { fg = "#d4d4d4" }
+value    = { fg = "#d4d4d4" }
+selected = { reversed = true }
+
+[cmp]
+border   = { fg = "#555555" }
+active   = { reversed = true, fg = "#d4d4d4" }
+inactive = { fg = "#888888" }
+
+[tasks]
+border  = { fg = "#555555" }
+title   = { fg = "#d4d4d4" }
+hovered = { underline = true, fg = "#ffffff" }
+
+[help]
+on      = { fg = "#ffffff" }
+run     = { fg = "#a0a0a0" }
+desc    = { fg = "#888888" }
+hovered = { reversed = true, bold = true }
+footer  = { fg = "#1e1e1e", bg = "#a0a0a0" }
+
+[filetype]
+rules = [
+  # Special files
+  { url = "*", is = "orphan", fg = "#ffffff" },
+  { url = "*", is = "exec",   fg = "#a0a0a0" },
+
+  # Folders — светлее, чем файлы
+  { url = "*/", fg = "#d4d4d4", bold = true },
+  # Files
+  { url = "*",  fg = "#888888" },
+]
+
+[icon]
+globs = []
+
+dirs = [
+  { name = ".config",     text = "\uf013", fg = "#a0a0a0" },
+  { name = ".git",        text = "\uf1d3", fg = "#a0a0a0" },
+  { name = ".github",     text = "\uf408", fg = "#a0a0a0" },
+  { name = ".npm",        text = "\ue71e", fg = "#a0a0a0" },
+  { name = "Desktop",     text = "\uf108", fg = "#d4d4d4" },
+  { name = "Development", text = "\uf121", fg = "#d4d4d4" },
+  { name = "Documents",   text = "\uf15c", fg = "#d4d4d4" },
+  { name = "Downloads",   text = "\uf019", fg = "#d4d4d4" },
+  { name = "Library",     text = "\uf02d", fg = "#d4d4d4" },
+  { name = "Movies",      text = "\uf03d", fg = "#d4d4d4" },
+  { name = "Music",       text = "\uf001", fg = "#d4d4d4" },
+  { name = "Pictures",    text = "\uf03e", fg = "#d4d4d4" },
+  { name = "Public",      text = "\uf0c0", fg = "#d4d4d4" },
+  { name = "Videos",      text = "\uf008", fg = "#d4d4d4" },
+]
+
+conds = [
+  # Special files
+  { if = "orphan", text = "\uf127", fg = "#ffffff" },
+  { if = "link",   text = "\uf0c1", fg = "#a0a0a0" },
+  { if = "block",  text = "\uf1c0", fg = "#d4d4d4" },
+  { if = "char",   text = "\uf1c0", fg = "#d4d4d4" },
+  { if = "fifo",   text = "\uf1c0", fg = "#d4d4d4" },
+  { if = "sock",   text = "\uf1e6", fg = "#d4d4d4" },
+  { if = "sticky", text = "\uf08d", fg = "#d4d4d4" },
+  { if = "dummy",  text = "\uf00d", fg = "#ffffff" },
+
+  # Folder icons
+  { if = "dir & hovered", text = "\uf115", fg = "#d4d4d4" },
+  { if = "dir",           text = "\uf07b", fg = "#d4d4d4" },
+
+  # Executable and regular files
+  { if = "exec", text = "\uf489", fg = "#a0a0a0" },
+  { if = "!dir", text = "\uf15b", fg = "#888888" },
+]

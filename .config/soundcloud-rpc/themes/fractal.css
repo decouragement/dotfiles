@@ -1,0 +1,507 @@
+/**
+ * @name Carbon
+ * @author richardhbtz (recolor)
+ * @version 1.3.0
+ * @description Carbon — чёрно-серая монохромная тема для Soundcloud
+ *              Основной фон #141414
+ *              Шрифт: Ubuntu Mono (как в исходнике)
+ *              Размеры типографики: как в исходнике
+ *              Скроллбар скрыт
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+    font-family: 'Ubuntu Mono';
+    font-weight: 700;
+}
+body::-webkit-scrollbar {
+    display: none;
+}
+body {
+    margin: 0;
+    font-family: 'Ubuntu Mono' !important;
+    background: #141414 !important;
+}
+
+/* ============================================================
+   СКРОЛЛБАР СКРЫТ
+   ============================================================ */
+::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+* {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.theme-dark {
+    /* === Core surfaces === */
+    --surface-color: #141414 !important;
+    --surface-rgb: 20, 20, 20 !important;
+    --primary-color: #d4d4d4 !important;
+    --primary-rgb: 212, 212, 212 !important;
+    --secondary-color: #d4d4d4 !important;
+    --secondary-rgb: 133, 133, 133 !important;
+    --highlight-color: #1e1e1e !important;
+    --highlight-rgb: 30, 30, 30 !important;
+    --link-color: #a0a0a0 !important;
+    --link-rgb: 160, 160, 160 !important;
+    --overlay-color: hsla(0, 0%, 100%, 0.08) !important;
+    --overlay-rgb: 255, 255, 255, 0.08 !important;
+    --imageBorder-color: hsla(0, 0%, 100%, 0.05) !important;
+    --imageBorder-rgb: 255, 255, 255, 0.05 !important;
+
+    /* === Accent usage === */
+    --artist-color: #c0c0c0 !important;
+    --artist-rgb: 192, 192, 192 !important;
+    --artist-pro-color: #e0e0e0 !important;
+    --artist-pro-rgb: 224, 224, 224 !important;
+    --artist-surface-color: #a0a0a0 !important;
+    --artist-surface-rgb: 160, 160, 160 !important;
+    --artist-pro-surface-color: #e0e0e0 !important;
+    --artist-pro-surface-rgb: 224, 224, 224 !important;
+
+    /* === Support colors === */
+    --support-bg-color: #d4d4d4 !important;
+    --support-bg-rgb: 212, 212, 212 !important;
+    --support-text-color: #141414 !important;
+    --support-text-rgb: 20, 20, 20 !important;
+    --support-hover-bg-color: #ffffff !important;
+    --support-hover-bg-rgb: 255, 255, 255 !important;
+    --support-hover-text-color: #141414 !important;
+    --support-hover-text-rgb: 20, 20, 20 !important;
+
+    /* === Background layers === */
+    --background-surface-color: #141414 !important;
+    --background-highlight-color: #1e1e1e !important;
+
+    /* === Fonts === */
+    --font-sans-serif-family: 'Ubuntu Mono' !important;
+    --font-monospace-family: 'Ubuntu Mono' !important;
+    --font-light-color: #d4d4d4 !important;
+    --font-dark-color: #141414 !important;
+    --font-special-color: #d4d4d4 !important;
+    --font-error-color: #a0a0a0 !important;
+    --font-primary-color: #d4d4d4 !important;
+    --font-secondary-color: #888888 !important;
+    --font-link-color: #a0a0a0 !important;
+
+    /* === Buttons === */
+    --button-light-background-color: #d4d4d4 !important;
+    --button-light-font-color: #141414 !important;
+    --button-dark-background-color: #141414 !important;
+    --button-dark-font-color: #d4d4d4 !important;
+    --button-special-background-color: #d4d4d4 !important;
+    --button-special-font-color: #141414 !important;
+
+    /* Focus/active states */
+    --button-focused-box-shadow: 0 0 0 2px #a0a0a0 inset !important;
+    --button-disabled-opacity: 0.4 !important;
+    --button-active-opacity: 0.6 !important;
+
+    /* Primary buttons */
+    --button-primary-background-color: #141414 !important;
+    --button-primary-font-color: #141414  !important;
+    --button-primary-hover-font-color: #d4d4d4 !important;
+    --button-primary-disabled-background-color: #d4d4d4 !important;
+    --button-primary-disabled-font-color: #141414 !important;
+    --button-primary-selected-background-color: #1e1e1e !important;
+    --button-primary-selected-font-color: #141414  !important;
+    --button-primary-selected-hover-font-color: #141414  !important;
+    --button-primary-selected-active-font-color: #d4d4d4 !important;
+
+    /* Secondary buttons */
+    --button-secondary-background-color: #1e1e1e !important;
+    --button-secondary-font-color: #d4d4d4 !important;
+    --button-secondary-hover-font-color: rgba(221, 15, 15, 0.6) !important;
+    --button-secondary-selected-background-color: #1e1e1e !important;
+    --button-secondary-selected-font-color: #141414  !important;
+    --button-secondary-selected-hover-font-color: rgba(160, 160, 160, 0.6) !important;
+
+    /* Tertiary buttons */
+    --button-tertiary-background-color: #0a0a0a !important;
+    --button-tertiary-font-color: #d4d4d4 !important;
+    --button-tertiary-selected-font-color: #d4d4d4 !important;
+
+    /* Links */
+    --link-standard-color: #a0a0a0 !important;
+    --link-standard-focus-box-shadow: 0 0 0 2px #a0a0a0 !important;
+    --link-standard-hover-color: #d4d4d4 !important;
+    --link-primary-color: #d4d4d4 !important;
+    --link-primary-focus-box-shadow: 0 0 0 2px #a0a0a0 !important;
+    --link-secondary-color: #d4d4d4 !important;
+
+    /* Inputs */
+    --input-default-background-color: #1e1e1e !important;
+    --input-default-font-color: #d4d4d4 !important;
+    --input-placeholder-font-color: #888888 !important;
+    --input-focused-border-color: #d4d4d4 !important;
+
+    /* Toggles */
+    --toggle-focused-box-shadow: 0 0 0 2px #a0a0a0 !important;
+    --toggle-on-body-color: #d4d4d4 !important;
+    --toggle-on-handle-color: #141414 !important;
+    --toggle-off-body-color: #555555 !important;
+    --toggle-off-handle-color: #d4d4d4 !important;
+}
+
+.playbackSoundBadge__showQueue,
+.creatorSubscriptionsButton,
+.sidebarModule__webiEmbeddedModule,
+.spotlightUpsellBanner__background,
+.sidebarContent {
+    display: none !important;
+}
+
+.header__logoLink {
+    background-size: contain !important;
+}
+
+.header {
+    background: rgba(20, 20, 20, 1) !important;
+    border-radius: 1px !important;
+}
+
+.playControls__inner {
+    background: rgba(20, 20, 20, 1) !important;
+    border-radius: 12px !important;
+}
+
+.sc-button.sc-button-secondary,
+.sc-button.sc-button-secondary:visited {
+    background:#141414 !important;
+    color: #d4d4d4 !important;
+    border-radius: 10px;
+    padding: 6px 18px;
+}
+
+.theme-dark,
+.theme-light,
+:root {
+    --special-color: #d4d4d4;
+    --special-rgb: 212, 212, 212;
+    --success-color: #d4d4d4;
+    --success-rgb: 212, 212, 212;
+    --error-color: #a0a0a0;
+    --error-rgb: 160, 160, 160;
+    --white-color: #d4d4d4;
+    --white-rgb: 212, 212, 212;
+    --black-color: #141414;
+    --black-rgb: 20, 20, 20;
+    --goPlus-color: linear-gradient(135deg, #555555, #d4d4d4);
+    --facebook-color: #555555;
+    --facebook-rgb: 85, 85, 85;
+    --twitter-color: #888888;
+    --twitter-rgb: 136, 136, 136;
+    --pinterest-color: #a0a0a0;
+    --pinterest-rgb: 160, 160, 160;
+    --tumblr-color: #555555;
+    --tumblr-rgb: 85, 85, 85;
+    --transparent-color: transparent;
+    --success-surface-color: #1e1e1e;
+    --success-surface-rgb: 30, 30, 30;
+    --warning-surface-color: #1e1e1e;
+    --warning-surface-rgb: 30, 30, 30;
+    --error-surface-color: #1e1e1e;
+    --error-surface-rgb: 30, 30, 30;
+    --background-light-color: #d4d4d4;
+    --background-dark-color: #141414;
+    --input-default-border-color: transparent;
+    --input-placeholder-border-color: transparent;
+    --input-invalid-border-color: #a0a0a0;
+    --input-invalid-font-color: #a0a0a0;
+    --input-disabled-border-color: transparent;
+    --checkbox-default-background-color: transparent;
+    --checkbox-default-border-color: #888888;
+    --checkbox-checked-background-color: #d4d4d4;
+    --checkbox-checked-border-color: #d4d4d4;
+    --typography-root-font-size: 1.075em;
+    --typography-display3-font-size: 3.2857142857142856rem;
+    --typography-display3-font-weight: 600;
+    --typography-display3-line-height: 2.5714285714285716rem;
+    --typography-display3-letter-spacing: -0.04em;
+    --typography-display3-font: 600 2.2857142857142856rem/2.5714285714285716rem 'Ubuntu Mono';
+    --typography-display2-font-size: 2.857142857142857rem;
+    --typography-display2-font-weight: 600;
+    --typography-display2-line-height: 2.5714285714285716rem;
+    --typography-display2-letter-spacing: -0.03em;
+    --typography-display2-font: 600 2.857142857142857rem/2.5714285714285716rem 'Ubuntu Mono';
+    --typography-display1-font-size: 4.285714285714286rem;
+    --typography-display1-font-weight: 600;
+    --typography-display1-line-height: 2.5714285714285716rem;
+    --typography-display1-letter-spacing: -0.02em;
+    --typography-display1-font: 600 4.285714285714286rem/2.5714285714285716rem 'Ubuntu Mono';
+    --typography-heading1-font-size: 2rem;
+    --typography-heading1-font-weight: 600;
+    --typography-heading1-line-height: 2.5714285714285716rem;
+    --typography-heading1-font: 600 2rem/2.5714285714285716rem 'Ubuntu Mono';
+    --typography-heading2-font-size: 1.5714285714285714rem;
+    --typography-heading2-font-weight: 600;
+    --typography-heading2-line-height: 2rem;
+    --typography-heading2-font: 600 1.5714285714285714rem/2rem 'Ubuntu Mono';
+    --typography-heading3-font-size: 1.2142857142857142rem;
+    --typography-heading3-font-weight: 600;
+    --typography-heading3-line-height: 1.7142857142857142rem;
+    --typography-heading3-font: 600 1.2142857142857142rem/1.7142857142857142rem 'Ubuntu Mono';
+    --typography-heading4-font-size: 1rem;
+    --typography-heading4-font-weight: 600;
+    --typography-heading4-line-height: 1.4285714285714286rem;
+    --typography-heading4-font: 600 1rem/1.4285714285714286rem 'Ubuntu Mono';
+    --typography-body-font-size: 1rem;
+    --typography-body-font-weight: 400;
+    --typography-body-line-height: 1.4285714285714286rem;
+    --typography-body-font: 400 1rem/1.4285714285714286rem 'Ubuntu Mono';
+    --typography-body1-font-size: 1.2142857142857142rem;
+    --typography-body1-font-weight: 400;
+    --typography-body1-line-height: 1.7142857142857142rem;
+    --typography-body1-font: 400 1.2142857142857142rem/1.7142857142857142rem 'Ubuntu Mono';
+    --typography-body2-font-size: 1rem !important;
+    --typography-body2-font-weight: 400;
+    --typography-body2-line-height: 1.4285714285714286rem;
+    --typography-body2-font: 400 1rem/1.4285714285714286rem 'Ubuntu Mono';
+    --typography-heading5-font-size: 0.8571428571428571rem;
+    --typography-heading5-font-weight: 600;
+    --typography-heading5-line-height: 1.1428571428571428rem;
+    --typography-heading5-font: 600 0.8571428571428571rem/1.1428571428571428rem 'Ubuntu Mono';
+    --typography-captions-font-size: 0.8571428571428571rem;
+    --typography-captions-font-weight: 400;
+    --typography-captions-line-height: 1.1428571428571428rem;
+    --typography-captions-font: 400 0.8571428571428571rem/1.1428571428571428rem 'Ubuntu Mono';
+    --typography-heading6-font-size: 0.7142857142857143rem;
+    --typography-heading6-font-weight: 600;
+    --typography-heading6-letter-spacing: 0.1em;
+    --typography-heading6-line-height: 1.1428571428571428rem;
+    --typography-heading6-text-transform: uppercase;
+    --typography-heading6-font: 600 0.7142857142857143rem/1.1428571428571428rem 'Ubuntu Mono';
+    --typography-micro-font-size: 0.7142857142857143rem;
+    --typography-micro-font-weight: 600;
+    --typography-micro-letter-spacing: 0.07142857142857142rem;
+    --typography-micro-line-height: 1.1428571428571428rem;
+    --typography-micro-text-transform: uppercase;
+    --typography-micro-font: 600 0.7142857142857143rem/1.1428571428571428rem 'Ubuntu Mono';
+    --spacing-0_25x: 2px;
+    --spacing-0_5x: 4px;
+    --spacing-0_75x: 6px;
+    --spacing-1x: 8px;
+    --spacing-1_25x: 10px;
+    --spacing-1_5x: 12px;
+    --spacing-1_75x: 14px;
+    --spacing-2x: 16px;
+    --spacing-2_5x: 20px;
+    --spacing-3x: 24px;
+    --spacing-3_5x: 28px;
+    --spacing-4x: 32px;
+    --spacing-5x: 40px;
+    --spacing-6x: 48px;
+    --spacing-7x: 56px;
+    --spacing-8x: 64px;
+    --artwork-1x-size: 8px;
+    --artwork-2x-size: 16px;
+    --artwork-3x-size: 24px;
+    --artwork-4x-size: 32px;
+    --artwork-5x-size: 40px;
+    --artwork-6x-size: 48px;
+    --artwork-8x-size: 64px;
+    --artwork-13x-size: 104px;
+    --artwork-15x-size: 120px;
+    --artwork-16x-size: 128px;
+    --artwork-18x-size: 144px;
+    --artwork-20x-size: 160px;
+    --artwork-25x-size: 200px;
+    --artwork-29x-size: 232px;
+    --artwork-40x-size: 320px;
+    --artwork-42x-size: 336px;
+    --artwork-45x-size: 360px;
+    --artwork-64x-size: 512px;
+    --breakpoints-xs: 480;
+    --breakpoints-sm: 768;
+    --breakpoints-md: 1152;
+    --breakpoints-lg: 1440;
+    --breakpoints-xl: 1920;
+    --borderRadiuses-4: 4px;
+    --borderRadiuses-8: 8px;
+    --borderRadiuses-10: 10px;
+    --borderRadiuses-16: 16px;
+    --borderRadiuses-20: 20px;
+    --borderRadiuses-50: 50px;
+    --borderRadiuses-100: 100px;
+}
+
+
+/* Search bar override */
+.searchTitle,
+.searchInput,
+.searchInput__input,
+.searchList,
+.search__input,
+.searchInput input,
+input[type="search"]{
+  background:#1e1e1e !important;
+}
+/* === НИЖНИЕ КНОПКИ БЕЗ ФОНА === */
+
+[class*="playControls"] button,
+[class*="playControls"] .sc-button,
+[class*="playback"] button,
+[class*="playback"] .sc-button,
+.sc-play-button,
+.sc-button-play,
+.playControl,
+.sc-ir {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+[class*="playControls"] svg,
+[class*="playback"] svg,
+.sc-play-button svg,
+.playControl svg {
+    fill: #d4d4d4 !important;
+    color: #d4d4d4 !important;
+}
+
+button[aria-label*="Play"],
+button[aria-label*="Pause"],
+.sc-play-button,
+.playControl {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+button[aria-label*="Play"] svg,
+button[aria-label*="Pause"] svg {
+    fill: #d4d4d4 !important;
+}
+
+button[aria-label*="Next"],
+button[aria-label*="Previous"],
+button[aria-label*="Skip"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+button[aria-label*="Next"] svg,
+button[aria-label*="Previous"] svg {
+    fill: #d4d4d4 !important;
+}
+
+button[aria-label*="Shuffle"],
+button[aria-label*="Repeat"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+button[aria-label*="Shuffle"] svg,
+button[aria-label*="Repeat"] svg {
+    fill: #d4d4d4 !important;
+}
+
+button[aria-label*="Like"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+button[aria-label*="Repost"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.playbackSoundBadge__controls button,
+.playbackSoundBadge__controls .sc-button {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.playbackSoundBadge__controls svg {
+    fill: #d4d4d4 !important;
+}
+
+[class*="playControls"] button:hover,
+[class*="playControls"] .sc-button:hover,
+button[aria-label*="Play"]:hover,
+button[aria-label*="Pause"]:hover,
+button[aria-label*="Next"]:hover,
+button[aria-label*="Previous"]:hover {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+[class*="playControls"] button:hover svg,
+[class*="playControls"] .sc-button:hover svg {
+    fill: #ffffff !important;
+}
+
+[class*="playControls"] button:active,
+[class*="playControls"] .sc-button:active {
+    background: transparent !important;
+    background-color: transparent !important;
+    opacity: 0.6 !important;
+}
+
+/* === ПРИНУДИТЕЛЬНОЕ ВЫРАВНИВАНИЕ РАЗМЕРОВ КНОПОК (19px) === */
+
+.playControls__controls svg,
+.playbackSoundBadge__controls svg,
+.playControls__buttons svg,
+[class*="playControls"] svg,
+[class*="playback"] svg {
+    width: 19px !important;
+    height: 19px !important;
+    min-width: 19px !important;
+    min-height: 19px !important;
+    max-width: 19px !important;
+    max-height: 19px !important;
+}
+
+.playControls__controls button,
+.playbackSoundBadge__controls button,
+[class*="playControls"] button,
+[class*="playback"] button {
+    width: auto !important;
+    height: auto !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    padding: 4px 6px !important;
+    margin: 0 2px !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.sc-button-next svg,
+.sc-button-prev svg,
+.sc-button-skip-next svg,
+.sc-button-skip-prev svg {
+    width: 19px !important;
+    height: 19px !important;
+}
+
+button[aria-label="Next track"] svg,
+button[aria-label="Previous track"] svg,
+button[aria-label="Skip to next"] svg,
+button[aria-label="Skip to previous"] svg {
+    width: 19px !important;
+    height: 19px !important;
+}
+
+.playControls__controls > div,
+.playbackSoundBadge__controls > div {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.playControls__controls > div svg,
+.playbackSoundBadge__controls > div svg {
+    width: 19px !important;
+    height: 19px !important;
+}

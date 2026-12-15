@@ -1,0 +1,14 @@
+
+# ==== Внешний вид ====
+background-color=#141414E6
+text-color=#c0c0c0
+border-color=#474747
+progress-color=#6F4E37
+border-radius=12
+
+
+# ==== Поведение ====
+default-timeout=5000
+
+# ==== Шрифт ====
+font=Montserrat Bold 11

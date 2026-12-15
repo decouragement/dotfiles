@@ -1,0 +1,12 @@
+{
+  "showRibbon": true,
+  "showViewHeader": false,
+  "nativeMenus": false,
+  "cssTheme": "mono black (monochrome, charcoal)",
+  "accentColor": "#b05a5a",
+  "theme": "obsidian",
+  "interfaceFontFamily": "Montserrat",
+  "textFontFamily": "Montserrat",
+  "baseFontSizeAction": false,
+  "monospaceFontFamily": "JetBrains Mono"
+}

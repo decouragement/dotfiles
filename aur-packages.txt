@@ -1,0 +1,9 @@
+l1p0-menus-git
+matuwall-bin
+papirus-folders-git
+python-customtkinter
+soundcloud-rpc-bin
+visual-studio-code-bin
+xdg-desktop-portal-termfilechooser-hunkyburrito-git
+zen-browser-bin
+topgrade

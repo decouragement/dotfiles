@@ -1,0 +1,103 @@
+/* User theme: overrides the bundled L1p0-Menus stylesheet. */
+.network-window { background: transparent; }
+.network-layer, .floating-panel, .floating-panel-wifi {
+  background: rgba(20,20,20,0.75);
+  background-image: none;
+  border: none;
+  border-radius: 8px;
+  box-shadow: none;
+  padding: 12px;
+}
+.network-window *, .network-layer *, .floating-panel-wifi * {
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #c0c0c0;
+}
+.header { background: #292929; border: none; border-radius: 8px; box-shadow: none; }
+.header-button { background: transparent; border: none; border-radius: 6px; margin: 3px; padding: 6px; }
+.header-button.active, .header-button.active:hover { background: #555555; color: #141414; border-radius: 6px; box-shadow: none; }
+.header-button:hover { background: #474747; border-radius: 6px; }
+.network-card, .saved-network-card { background: #353535; border-radius: 8px; padding: 8px; margin: 4px; box-shadow: none; }
+.network-card.active { box-shadow: none; border: 1px solid #e6e6e6; }
+.network-layer button, .floating-panel-wifi button { background: #353535; border: none; border-radius: 6px; box-shadow: none; padding: 6px 10px; }
+.network-layer button:hover, .floating-panel-wifi button:hover { background: #474747; box-shadow: none; }
+.network-layer .header-button.active { background: #555555; color: #141414; }
+.network-layer .header-button:not(.active) { background: transparent; }
+.network-layer button:checked, .network-layer .confirm-button { background: #555555; color: #141414; }
+.network-layer .network-card.active .connect-button, .forget-button, .disconnect-button { background: #474747; color: #ffffff; }
+.network-layer .network-card.active .connect-button:hover, .forget-button:hover, .disconnect-button:hover { background: #555555; }
+.network-layer switch, .floating-panel-wifi switch { background: #474747; border-radius: 999px; border: none; }
+.network-layer switch:checked, .floating-panel-wifi switch:checked { background: #555555; }
+.network-layer switch > slider, .floating-panel-wifi switch > slider { background: #777777; border: none; border-radius: 999px; min-width: 18px; min-height: 18px; box-shadow: none; }
+.network-layer switch:hover > slider, .floating-panel-wifi switch:hover > slider { box-shadow: none; }
+.network-layer switch > image { color: transparent; }
+.password-entry, .popup-entry { background: #292929; color: #c0c0c0; border: 1px solid #474747; border-radius: 6px; padding: 8px; box-shadow: none; }
+.password-entry:focus-within, .popup-entry:focus-within { border-color: #e6e6e6; }
+.popup-entry.error { color: #474747; }
+.header-label { font-size: 11px; margin: 6px; }
+.wifi-icon { margin-right: 10px; }
+.scrolled-menu scrollbar.vertical { background: #292929; }
+.scrolled-menu scrollbar.vertical slider { background: #777777; }
+.scrolled-menu overshoot.top, .scrolled-menu overshoot.bottom { background: transparent; }
+
+.network-layer switch:checked > slider, .floating-panel-wifi switch:checked > slider { background: #141414; }
+.network-layer .header-button.active *, .network-layer button:checked *, .network-layer .confirm-button * { color: #141414; }
+
+/* Compact monochrome control center */
+.network-layer, .floating-panel, .floating-panel-wifi {
+  background: rgba(20,20,20,0.82); border-radius: 12px; padding: 10px;
+}
+.network-window *, .network-layer *, .floating-panel-wifi * { font-size: 12px; font-weight: 600; }
+.network-layer .header, .floating-panel-wifi .header { background: #202020; border-radius: 10px; padding: 2px; }
+.network-layer .header-button, .floating-panel-wifi .header-button { padding: 5px 10px; margin: 2px; border-radius: 8px; }
+.network-layer .header-button.active, .network-layer .header-button.active:hover, .floating-panel-wifi .header-button.active { background: #424242; color: #eeeeee; }
+.network-layer .header-button.active *, .floating-panel-wifi .header-button.active * { color: #eeeeee; }
+.network-layer .network-card, .network-layer .saved-network-card, .floating-panel-wifi .network-card, .floating-panel-wifi .saved-network-card { background: rgba(255,255,255,0.045); border: 1px solid transparent; border-radius: 9px; padding: 5px 8px; margin: 2px 0; }
+.network-layer .network-card.active, .floating-panel-wifi .network-card.active { background: rgba(255,255,255,0.085); border: 1px solid rgba(255,255,255,0.10); }
+.network-layer button, .floating-panel-wifi button { background: #303030; border-radius: 8px; padding: 4px 9px; min-height: 20px; }
+.network-layer .connect-button, .network-layer .disconnect-button, .network-layer .network-card.active .connect-button, .floating-panel-wifi .connect-button, .floating-panel-wifi .disconnect-button { background: #353535; color: #dedede; border-radius: 12px; padding: 4px 10px; }
+.network-layer button:hover, .floating-panel-wifi button:hover { background: #454545; }
+.network-layer switch, .floating-panel-wifi switch { min-width: 32px; min-height: 16px; background: #404040; }
+.network-layer switch:checked, .floating-panel-wifi switch:checked { background: #555555; }
+.network-layer switch > slider, .floating-panel-wifi switch > slider { min-width: 15px; min-height: 15px; background: #777777; }
+.network-layer switch:checked > slider, .floating-panel-wifi switch:checked > slider { background: #252525; }
+.header-label { font-size: 10px; font-weight: 600; color: #999999; margin: 5px; }
+.network-layer .wifi-icon, .floating-panel-wifi .wifi-icon { margin-right: 7px; }
+
+/* Gray controls, white foreground */
+.network-layer button:checked, .floating-panel-wifi button:checked,
+.network-layer .confirm-button, .floating-panel-wifi .confirm-button,
+.network-layer .header-button.active, .floating-panel-wifi .header-button.active { background: #454545; color: #ffffff; }
+.network-layer button:checked *, .floating-panel-wifi button:checked *,
+.network-layer .confirm-button *, .floating-panel-wifi .confirm-button *,
+.network-layer .header-button.active *, .floating-panel-wifi .header-button.active * { color: #ffffff; }
+.network-layer switch, .floating-panel-wifi switch { background: #303030; }
+.network-layer switch:checked, .floating-panel-wifi switch:checked { background: #555555; }
+.network-layer switch > slider, .floating-panel-wifi switch > slider { background: #777777; }
+.network-layer switch:checked > slider, .floating-panel-wifi switch:checked > slider { background: #aaaaaa; }
+
+/* Consistent typography and section spacing */
+.network-window label, .network-layer label, .floating-panel-wifi label {
+ font-family: "Montserrat", sans-serif; font-weight: 600; color: #ffffff;
+}
+.network-window .header-label, .network-layer .header-label, .floating-panel-wifi .header-label,
+.network-layer .header-label label, .floating-panel-wifi .header-label label {
+ font-family: "Montserrat", sans-serif; font-size: 12px; font-weight: 700;
+ color: #bcbcbc; letter-spacing: 0; margin: 8px 0 5px 0;
+}
+.network-layer .header-button.active, .floating-panel-wifi .header-button.active { background: #454545; color: #ffffff; }
+.network-layer switch:checked > slider, .floating-panel-wifi switch:checked > slider { background: #aaaaaa; }
+
+/* Hide signal icons in network rows only. */
+.network-card .wifi-icon,
+.saved-network-card .wifi-icon,
+.network-card > image:first-child,
+.saved-network-card > image:first-child {
+  opacity: 0;
+  -gtk-icon-size: 0px;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
