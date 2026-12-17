@@ -1,22 +1,23 @@
-Cache and logs
-.cache/
-Cache/
-*.log
-*.tmp
-*.bak
-Private data
-.env
-.env.*
-*.key
-*.pem
-cookie
-cookies.sqlite
-fish_history
-fish_variables
-Application data
-.config/easyeffects/db/
-.config/Code/User/globalStorage/
-.config/Code/User/workspaceStorage/
-System files
-.DS_Store
-Thumbs.db
+# Temporary files
+*.swp
+*.swo
+*.orig
+*.old
+*~
+
+# Credentials
+*.token
+*.secret
+secrets/
+credentials/
+
+# Application data
+.config/*/Cache/
+.config/*/GPUCache/
+.config/*/Code Cache/
+
+# Personal Fish state
+.config/fish/fish_variables
+
+# EasyEffects device-specific configuration
+.config/easyeffects/

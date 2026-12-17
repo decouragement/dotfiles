@@ -1,9 +1,9 @@
 /* User theme: overrides the bundled L1p0-Menus stylesheet. */
 .network-window { background: transparent; }
 .network-layer, .floating-panel, .floating-panel-wifi {
-  background: rgba(20,20,20,0.75);
+  background: rgba(20,20,20,0.94);
   background-image: none;
-  border: none;
+  border: 1px solid rgba(217,217,217,0.12);
   border-radius: 8px;
   box-shadow: none;
   padding: 12px;
@@ -46,7 +46,10 @@
 
 /* Compact monochrome control center */
 .network-layer, .floating-panel, .floating-panel-wifi {
-  background: rgba(20,20,20,0.82); border-radius: 12px; padding: 10px;
+  background: rgba(20,20,20,0.94);
+  border: 1px solid rgba(217,217,217,0.12);
+  border-radius: 12px;
+  padding: 10px;
 }
 .network-window *, .network-layer *, .floating-panel-wifi * { font-size: 12px; font-weight: 600; }
 .network-layer .header, .floating-panel-wifi .header { background: #202020; border-radius: 10px; padding: 2px; }

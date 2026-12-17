@@ -1,4 +1,3 @@
-/* colors defined at top for easy configuring */
 @define-color background rgba(20,20,20, 0.9);
 @define-color second-background #353535;
 @define-color text #C0C0C0;
@@ -25,8 +24,6 @@
   font-weight: 700;
 }
 
-
-
 window#waybar {
   background-color: transparent;
   border-bottom: 0;
@@ -42,7 +39,6 @@ window#waybar.empty #window {
   background-color: transparent;
 }
 
-/* configuring the modules */
 .modules-left {
   margin: 10px 0 0 10px;
   padding: 0;
@@ -67,8 +63,6 @@ window#waybar.empty #window {
 button {
   border: none;
 }
-
-/* left island */
 
 #custom-arch {
   padding: 0 8px;
@@ -95,7 +89,6 @@ button {
   color: @color1;
 }
 
-/* workspace pannel */
 #workspaces button {
   min-width: 0;
   padding: 0 8px 0 8px;
@@ -111,6 +104,7 @@ button {
 #workspaces button.active {
   color: @focused2;
   background-color: @second-background;
+  border-radius: 0;
 }
 
 #workspaces button.urgent {
@@ -125,30 +119,9 @@ button {
   margin-right: 0;
 }
 
-/* media player */
-#mpris {
-  padding: 0 10px;
-  color: @text;
-  background-color: #141414;
-  color: #d9d9d9;
-  border-radius: 8px;
-  margin-left: 0;
-}
-
-#custom-cava {
-    color: #D9D9D9;
-    font-family: "JetBrains Mono";
-    font-size: 13px;
-    padding: 0 10px 0 6px;
-    margin: 0;
-}
-
-/* center module */
 #window {
-  padding: 0 5px;
+  padding: 0 10px;
 }
-
-/* Right Island */
 
 #clock,
 #cpu,
@@ -168,6 +141,7 @@ button {
 
 #wireplumber {
   padding: 0 5px;
+  font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat";
 }
 
 #wireplumber:hover {
@@ -175,6 +149,10 @@ button {
 }
 
 #wireplumber.muted {
+  color: @urgent;
+}
+
+#wireplumber.muted:hover {
   color: @urgent;
 }
 
@@ -203,29 +181,63 @@ button {
   border-radius: 4px;
 }
 
+#network {
+  font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Font Awesome 6 Free", "Montserrat";
+}
+
 #network.disconnected {
   color: @urgent;
 }
 
-/* Rounded islands */
+#network.disabled,
+#network.disabled:hover,
+#network.disconnected,
+#network.disconnected:hover {
+  color: #B05A5A;
+}
+
+#network.linked {
+  color: #777777;
+}
+
 #left, #right, #window {
   background-color: @background;
   border: 1px solid alpha(@borders, 0.30);
   border-radius: 8px;
   padding: 0 5px;
 }
-#left { padding: 0 0 0 5px; }
-#workspaces { margin-right: 5px; }
+
+#left {
+  padding: 0 0 0 5px;
+}
+
+#workspaces {
+  margin-right: 5px;
+}
+
 #mpris {
-  background-color: #e6e6e6;
+  background-color: #d9d9d9;
   color: #141414;
   border-radius: 7px;
   border: none;
   margin: 1px 1px 1px 0;
   padding: 0 10px;
 }
-#mpris.stopped { background: transparent; padding: 0; margin: 0; }
-#window { padding: 0 10px; }
+
+#custom-cava {
+  color: #d9d9d9;
+  font-family: "JetBrains Mono";
+  font-size: 13px;
+  padding: 0 10px 0 6px;
+  margin: 0;
+}
+
+#mpris.stopped {
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
+
 window#waybar.empty #window {
   background: transparent;
   border: none;
@@ -234,30 +246,69 @@ window#waybar.empty #window {
   min-width: 0;
   opacity: 0;
 }
-#cpu { padding-right: 5px; }
-#memory { padding-left: 5px; }
-button:hover { box-shadow: none; text-shadow: none; }
 
-#workspaces button.active { border-radius: 0; }
-#wireplumber { font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat"; }
-#wireplumber.muted:hover { color: @urgent; }
+#cpu {
+  padding-right: 5px;
+}
 
-#bluetooth { padding: 0 5px; font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat"; }
-#bluetooth.connected { color: @text; }
-#bluetooth.disabled, #bluetooth.off { color: #B05A5A; }
+#memory {
+  padding: 0 6px;
+  margin: 0;
+}
 
-#network { font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Font Awesome 6 Free", "Montserrat"; }
+button:hover {
+  box-shadow: none;
+  text-shadow: none;
+}
 
-#network.disconnected, #network.disabled, #network.linked { color: #777777; }
+#bluetooth {
+  padding: 0 5px;
+  font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat";
+}
 
-#network.disabled, #network.disabled:hover, #network.disconnected, #network.disconnected:hover { color: #B05A5A; }
-#network.linked { color: #777777; }
+#bluetooth.connected {
+  color: @text;
+}
 
-#clock { background-color: @background; border: 1px solid alpha(@borders, 0.30); border-radius: 8px; padding: 0 10px; }
-#custom-weather { padding: 0 8px; }
-#memory { padding: 0 6px; margin: 0; }
+#bluetooth.disabled,
+#bluetooth.off {
+  color: #B05A5A;
+}
 
-#custom-power-profile { padding: 0 4px 0 12px; color: @text; font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat"; }
-#custom-timer { background-color: @background; border: 1px solid alpha(@borders, 0.30); border-radius: 8px; padding: 0 10px; color: @text; }
-#custom-timer.paused { color: #888888; }
-#custom-timer.idle { background: transparent; border: none; padding: 0; margin: 0; min-width: 0; }
+#custom-weather {
+  padding: 0 8px;
+}
+
+#custom-power-profile {
+  padding: 0 4px 0 12px;
+  color: @text;
+  font-family: "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Montserrat";
+}
+
+#time {
+  background-color: @background;
+  border: 1px solid alpha(@borders, 0.30);
+  border-radius: 8px;
+  padding: 0;
+}
+
+#clock,
+#custom-timer {
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0 10px;
+  color: @text;
+}
+
+#custom-timer.paused {
+  color: #888888;
+}
+
+#custom-timer.idle {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}

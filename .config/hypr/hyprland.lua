@@ -4,14 +4,33 @@ require("env")
 require("input")
 require("looknfeel")
 
+-- Render
 
+hl.config({
+    render = {
+        cm_auto_hdr = 0,
+    },
+})
+
+-- Monitors
 
 hl.monitor({
-    output = "",
-    mode = "preferred",
-    position = "auto",
+    output = "eDP-1",
     scale = 1,
+    disabled = 1,
 })
+
+hl.monitor({
+    output = "HDMI-A-1",
+    mode = "1920x1080@180",
+    position = "0x0",
+    scale = 1,
+    bitdepth = 8,
+    cm = "srgb",
+    disabled = 0,
+})
+
+-- Window rules
 
 hl.window_rule({
     name = "suppress-maximize-events",
@@ -55,27 +74,29 @@ hl.window_rule({
 
 hl.window_rule({
     name = "easyeffects-floating",
-    match = { class = "^com[.]github[.]wwmm[.]easyeffects$" },
+    match = {
+        class = "^com[.]github[.]wwmm[.]easyeffects$",
+    },
     float = true,
     size = "1000 700",
     center = true,
-    move = "900 540"
+    move = "900 540",
 })
 
 hl.window_rule({
     name = "pavucontrol-floating",
-    match = { class = "^org[.]pulseaudio[.]pavucontrol$" },
+    match = {
+        class = "^org[.]pulseaudio[.]pavucontrol$",
+    },
     float = true,
     size = "700 500",
     center = true,
-    move = "1300 50"
+    move = "1300 50",
 })
 
 hl.window_rule({
     name = "disable-window-drag",
-    match = {
-        class = ".*",
-    },
+    match = { class = ".*" },
     no_xdg_drags = true,
 })
 
@@ -86,3 +107,16 @@ hl.window_rule({
     no_xdg_drags = true,
 })
 
+hl.window_rule({
+    name = "happ",
+    match = { class = "(?i).*happ.*" },
+    float = true,
+    size = "900 600",
+    center = true,
+})
+
+hl.window_rule({
+    name = "vscode-workspace",
+    match = { initial_class = "(?i).*code.*" },
+    workspace = "2 silent",
+})
