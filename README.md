@@ -1,6 +1,6 @@
-# Arch Linux Dotfiles
+# Linux Dotfiles
 
-Personal Arch Linux configuration.
+Personal Linux configuration.
 
 ## Components
 
@@ -23,4 +23,4 @@ chmod +x install.sh
 ./install.sh
 ```
 
-Requires Arch Linux and an AUR helper (paru or yay).
+Requires an AUR helper (paru or yay).
