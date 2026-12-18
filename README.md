@@ -24,3 +24,7 @@ chmod +x install.sh
 ```
 
 Requires an AUR helper (paru or yay).
+
+## Preview
+
+![Desktop](screenshots/screen.png)
