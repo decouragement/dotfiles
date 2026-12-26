@@ -29,4 +29,4 @@ Requires an AUR helper (paru or yay).
 
 ## Preview
 
-![Desktop](screenshots/desktop.png)
+![Desktop](screenshots/desktop-new.png)
