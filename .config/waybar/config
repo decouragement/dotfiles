@@ -137,8 +137,7 @@
             "custom/power-profile",
             "custom/pacman",
             "hyprland/workspaces",
-            "custom/cava",
-            "mpris"
+            "custom/cava"
         ]
     },
     "bluetooth": {

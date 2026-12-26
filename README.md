@@ -13,6 +13,8 @@ Personal Linux configuration.
 - Fonts and icons
 - Wallpapers
 - System utilities
+- SoundCloud RPC
+- Fractal Lyrics 2.1.1
 
 ## Installation
 

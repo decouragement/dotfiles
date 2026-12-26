@@ -297,5 +297,6 @@
         "terminal.ansiBrightWhite": "#DDD5C4",
         "editor.inactiveSelectionBackground": "#DDB76E30",
         "editor.selectionHighlightBackground": "#DDB76E20"
-    }
+    },
+    "jupyter.askForKernelRestart": false
 }

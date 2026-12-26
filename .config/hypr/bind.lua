@@ -39,7 +39,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd(notes, { workspace = "2 silent" })
 
     -- Workspace 3
-    hl.exec_cmd(waitTray .. "/usr/bin/soundcloud-rpc", {
+    hl.exec_cmd(waitTray .. "~/.local/bin/soundcloud-rpc", {
         workspace = "3 silent"
     })
 
@@ -65,7 +65,7 @@ hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(messanger))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("/usr/sbin/wofi"))
 hl.bind(mainMod .. " + O", hl.dsp.window.float())
 hl.bind(mainMod .. " + P", hl.dsp.layout("togglesplit"))
-hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("/usr/bin/soundcloud-rpc"))
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("~/.local/bin/soundcloud-toggle"))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("/usr/bin/vesktop"))
 hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("/usr/bin/tg-ws-proxy-tray-linux"))
 hl.bind(mainMod .. " + SHIFT + K", hl.dsp.exec_cmd("obs"))

@@ -45,8 +45,8 @@ sep_outer = { open = "", close = "" }
 
 
 [mode]
-normal_main = { fg = "#141414", bg = "#d4d4d4", bold = true }
-normal_alt  = { fg = "#d4d4d4", bg = "#1e1e1e" }
+normal_main = { fg = "#141414", bg = "#d9d9d9", bold = true }
+normal_alt  = { fg = "#d9d9d9", bg = "#1e1e1e" }
 
 select_main = { fg = "#141414", bg = "#a0a0a0", bold = true }
 select_alt  = { fg = "#a0a0a0", bg = "#1e1e1e" }
@@ -61,21 +61,21 @@ preview = { underline = true }
 padding = { open = "█", close = "█" }
 
 [status]
-overall = { }
-sep_left = { open = "", close = "" }
-sep_right = { open = "", close = "" }
+overall = { fg = "#d9d9d9" }
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
 
 # Permissions
 perm_sep   = { fg = "#3a3a3a" }
-perm_type  = { fg = "#d4d4d4" }
+perm_type  = { fg = "#d9d9d9" }
 perm_read  = { fg = "#a0a0a0" }
-perm_write = { fg = "#ffffff" }
+perm_write = { fg = "#d9d9d9" }
 perm_exec  = { fg = "#888888" }
 
 # Progress
-progress_label  = { fg = "#d4d4d4", bold = true }
+progress_label  = { fg = "#d9d9d9", bold = true }
 progress_normal = { fg = "#a0a0a0", bg = "#1e1e1e" }
-progress_error  = { fg = "#ffffff", bg = "#555555" }
+progress_error  = { fg = "#d9d9d9", bg = "#555555" }
 
 [which]
 cols            = 3

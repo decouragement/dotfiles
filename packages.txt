@@ -12,7 +12,6 @@ chromium
 clang
 cmake
 debugedit
-discord
 dotnet-sdk
 easyeffects
 efibootmgr
@@ -118,6 +117,7 @@ sof-firmware
 steam
 sudo
 telegram-desktop
+torbrowser-launcher
 tree
 ttf-cascadia-code-nerd
 ttf-dejavu

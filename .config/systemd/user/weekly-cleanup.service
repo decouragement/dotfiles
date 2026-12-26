@@ -6,3 +6,6 @@ Type=oneshot
 ExecStart=%h/.local/bin/weekly-cleanup.sh
 Nice=19
 IOSchedulingClass=idle
+NoNewPrivileges=true
+PrivateTmp=true
+TimeoutStartSec=10min

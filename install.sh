@@ -1,4 +1,3 @@
-
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -273,6 +272,11 @@ if (( SOUNDCLOUD )); then
     info 'Installing SoundCloud RPC...'
 
     install_aur soundcloud-rpc-bin
+
+    for item in soundcloud-rpc soundcloud-toggle; do
+        copy_item "$ROOT/.local/bin/$item" "$HOME/.local/bin/$item"
+        chmod +x "$HOME/.local/bin/$item"
+    done
 
     for item in themes plugins; do
         copy_item "$ROOT/.config/soundcloud-rpc/$item" \

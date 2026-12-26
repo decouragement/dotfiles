@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+
+APP="$HOME/.local/bin/soundcloud-rpc"
+
+# Если приложение полностью закрыто — запускаем
+if ! pgrep -f '[s]oundcloud-rpc/app.asar' >/dev/null; then
+    exec "$APP"
+fi
+
+# Ищем SoundCloud в системном трее
+ITEMS=$(busctl --user get-property \
+    org.kde.StatusNotifierWatcher \
+    /StatusNotifierWatcher \
+    org.kde.StatusNotifierWatcher \
+    RegisteredStatusNotifierItems 2>/dev/null)
+
+while read -r item; do
+    service="${item%%/*}"
+    path="/${item#*/}"
+
+    id=$(busctl --user get-property \
+        "$service" "$path" \
+        org.kde.StatusNotifierItem Id 2>/dev/null)
+
+    if [[ "$id" == 's "chrome_status_icon_1"' ]]; then
+        busctl --user call \
+            "$service" "$path" \
+            org.kde.StatusNotifierItem \
+            Activate ii 0 0
+        exit $?
+    fi
+done < <(printf '%s\n' "$ITEMS" | grep -oP '"\K[^"]+')
+
+exit 1
